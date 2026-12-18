@@ -1,0 +1,13 @@
+# Model weights & large data files (too big for GitHub)
+*.pth
+*.safetensors
+*.bin
+*.npy
+*.pt
+*.ckpt
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
